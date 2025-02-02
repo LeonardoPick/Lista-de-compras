@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>quicklist</title>
+    <link rel="stylesheet" href="styles/index.css" />
+  </head>
+  <body>
+    <div id="box">
+      <div id="logo">
+        <img src="./assets/logo.svg" alt="logo" />
+      </div>
+      <div id="title">
+        <a href="#">&lt;- Voltar</a>
+        <h1>Compras da semana</h1>
+      </div>
+      <div id="put-items">
+        <input type="text" placeholder="Adicione um novo item" />
+        <button>Adicionar item</button>
+      </div>
+      <div id="items">
+        <ul>
+          <li>
+            <div class="checkbox-image"></div>
+            <input type="checkbox" name="item" />
+            <p>Galetinho primo canto</p>
+            <img src="./assets/icons/Frame-3.svg" alt="" />
+          </li>
+          <li>
+            <div class="checkbox-image"></div>
+            <input type="checkbox" name="item" />
+            <p>Pão de forma</p>
+            <img src="./assets/icons/Frame-3.svg" alt="" />
+          </li>
+        </ul>
+      </div>
+      <div id="remove" class="hidden">
+        <img src="./assets/icons/warning-circle-filled.svg" alt="" />
+        <label>O Item foi removido da lista</label>
+        <a href="#">
+          <img src="./assets/icons/delete-small.svg" alt="" />
+        </a>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
